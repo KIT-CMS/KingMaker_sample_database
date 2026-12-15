@@ -48,5 +48,10 @@
     "nfiles": 39,
     "nick": "WWto2L2Nu_powheg_2022postEE",
     "sample_type": "diboson",
-    "xsec": 11.79
+    "xsec": 12.64996802192782,
+    "xsec_ref": {
+        "calculation": "11.79 * (1558.9-149.7)/1313.4",
+        "order": "NNLO(QCD)xNLO(EW), qq only",
+        "reference": "XSDB (https://xsecdb-xsdb-official.app.cern.ch) * MATRIX (https://twiki.cern.ch/twiki/bin/viewauth/CMS/MATRIXCrossSectionsat13p6TeV) K"
+    }
 }

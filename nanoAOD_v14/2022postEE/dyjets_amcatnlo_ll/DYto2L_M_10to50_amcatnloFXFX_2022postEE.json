@@ -148,5 +148,10 @@
     "nfiles": 139,
     "nick": "DYto2L_M_10to50_amcatnloFXFX_2022postEE",
     "sample_type": "dyjets_amcatnlo_ll",
-    "xsec": 20950
+    "xsec": 20950,
+    "xsec_ref": {
+        "calculation": "20950",
+        "order": "NLO(QCD)",
+        "reference": "XSDB (https://xsecdb-xsdb-official.app.cern.ch) NLO kept, the twiki has no value below 50 GeV"
+    }
 }

@@ -17,5 +17,10 @@
     "nfiles": 8,
     "nick": "TWminusto4Q_2022preEE",
     "sample_type": "singletop",
-    "xsec": 19.971355099500002
+    "xsec": 19.971355099500002,
+    "xsec_ref": {
+        "calculation": "87.9/2 * 0.6741^2",
+        "order": "NLO(QCD)+NNLL",
+        "reference": "SingleTopNNLORef (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/SingleTopNNLORef), W BR 0.3258/0.6741 (PDG)"
+    }
 }

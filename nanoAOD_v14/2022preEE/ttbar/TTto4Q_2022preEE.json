@@ -148,5 +148,10 @@
     "nfiles": 139,
     "nick": "TTto4Q_2022preEE",
     "sample_type": "ttbar",
-    "xsec": 419.6938241160001
+    "xsec": 419.6938241160001,
+    "xsec_ref": {
+        "calculation": "923.6 * 0.6741^2",
+        "order": "NNLO(QCD)+NNLL",
+        "reference": "TtbarNNLO (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/TtbarNNLO), W BR 0.3258/0.6741"
+    }
 }

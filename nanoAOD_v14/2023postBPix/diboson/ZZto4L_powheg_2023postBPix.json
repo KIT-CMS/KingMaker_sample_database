@@ -32,5 +32,10 @@
     "nfiles": 23,
     "nick": "ZZto4L_powheg_2023postBPix",
     "sample_type": "diboson",
-    "xsec": 1.39
+    "xsec": 1.4642997648065,
+    "xsec_ref": {
+        "calculation": "1.39 * (387.0-44.3+163.3-13.3)/(322.9+144.8)",
+        "order": "NNLO(QCD)xNLO(EW), qq only",
+        "reference": "XSDB (https://xsecdb-xsdb-official.app.cern.ch) * MATRIX (https://twiki.cern.ch/twiki/bin/viewauth/CMS/MATRIXCrossSectionsat13p6TeV) K"
+    }
 }

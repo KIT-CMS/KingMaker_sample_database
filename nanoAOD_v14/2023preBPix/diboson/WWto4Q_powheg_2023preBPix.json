@@ -68,5 +68,10 @@
     "nfiles": 59,
     "nick": "WWto4Q_powheg_2023preBPix",
     "sample_type": "diboson",
-    "xsec": 50.79
+    "xsec": 54.49464595705801,
+    "xsec_ref": {
+        "calculation": "50.79 * (1558.9-149.7)/1313.4",
+        "order": "NNLO(QCD)xNLO(EW), qq only",
+        "reference": "XSDB (https://xsecdb-xsdb-official.app.cern.ch) * MATRIX (https://twiki.cern.ch/twiki/bin/viewauth/CMS/MATRIXCrossSectionsat13p6TeV) K"
+    }
 }

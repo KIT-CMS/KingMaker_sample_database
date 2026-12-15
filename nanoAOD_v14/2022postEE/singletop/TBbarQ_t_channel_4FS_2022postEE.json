@@ -25,5 +25,10 @@
     "nfiles": 16,
     "nick": "TBbarQ_t_channel_4FS_2022postEE",
     "sample_type": "singletop",
-    "xsec": 145.0
+    "xsec": 145.0,
+    "xsec_ref": {
+        "calculation": "145.0",
+        "order": "NNLO(QCD)",
+        "reference": "SingleTopNNLORef (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/SingleTopNNLORef) t-channel"
+    }
 }

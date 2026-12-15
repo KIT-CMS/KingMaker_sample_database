@@ -427,5 +427,10 @@
     "nfiles": 418,
     "nick": "TTtoLNu2Q_2023preBPix",
     "sample_type": "ttbar",
-    "xsec": 405.685352016
+    "xsec": 405.685352016,
+    "xsec_ref": {
+        "calculation": "923.6 * 2*0.3258*0.6741",
+        "order": "NNLO(QCD)+NNLL",
+        "reference": "TtbarNNLO (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/TtbarNNLO), W BR 0.3258/0.6741"
+    }
 }

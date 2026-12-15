@@ -12,5 +12,10 @@
     "nfiles": 3,
     "nick": "TBbartoLplusNuBbar_s_channel_4FS_2022preEE",
     "sample_type": "singletop",
-    "xsec": 2.3600952
+    "xsec": 2.3600952,
+    "xsec_ref": {
+        "calculation": "7.244 * 0.3258",
+        "order": "NNLO(QCD)",
+        "reference": "SingleTopNNLORef (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/SingleTopNNLORef) s-channel, W BR 0.3258/0.6741 (PDG)"
+    }
 }
