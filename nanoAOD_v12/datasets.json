@@ -29490,6 +29490,17 @@
         "sample_type": "singletop",
         "xsec": 35.85
     },
+    "SingleMuon_Run2022C-22Sep2023-v1": {
+        "dbs": "/SingleMuon/Run2022C-22Sep2023-v1/NANOAOD",
+        "era": "2022preEE",
+        "generator_weight": 1.0,
+        "instance": "prod/global",
+        "nevents": 20162441,
+        "nfiles": 35,
+        "nick": "SingleMuon_Run2022C-22Sep2023-v1",
+        "sample_type": "data",
+        "xsec": 1.0
+    },
     "SingleMuon_aakhmets-data_2018UL_singlemuon_SingleMuon_Run2018A_1729863731-00000000000000000000000000000000": {
         "dbs": "/SingleMuon/aakhmets-data_2018UL_singlemuon_SingleMuon_Run2018A_1729863731-00000000000000000000000000000000/USER",
         "era": "2018",

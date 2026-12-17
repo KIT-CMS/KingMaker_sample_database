@@ -1245,6 +1245,17 @@
         "sample_type": "data",
         "xsec": 1.0
     },
+    "SingleMuon_Run2022C_2022preEE": {
+        "dbs": "/SingleMuon/Run2022C-22Sep2023-v1/MINIAOD",
+        "era": "2022preEE",
+        "generator_weight": 1.0,
+        "instance": "prod/global",
+        "nevents": 20162441,
+        "nfiles": 19,
+        "nick": "SingleMuon_Run2022C_2022preEE",
+        "sample_type": "data",
+        "xsec": 1.0
+    },
     "TBbarQ_t_channel_4FS_2022postEE": {
         "dbs": "/TBbarQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8/Run3Summer22EEMiniAODv4-130X_mcRun3_2022_realistic_postEE_v6-v2/MINIAODSIM",
         "era": "2022postEE",
