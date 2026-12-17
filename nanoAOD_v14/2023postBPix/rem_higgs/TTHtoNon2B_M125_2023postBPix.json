@@ -1,0 +1,76 @@
+{
+    "dbs": "/TTHtoNon2B_M-125_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23BPixMiniAODv4-130X_mcRun3_2023_realistic_postBPix_v2-v2/MINIAODSIM",
+    "era": "2023postBPix",
+    "filelist": [
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_0.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_1.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_10.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_11.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_12.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_13.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_14.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_15.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_16.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_17.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_18.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_19.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_2.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_20.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_21.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_22.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_3.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_4.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_5.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_6.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_7.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_8.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023BPix/TTHtoNon2B_M125/nano_9.root"
+    ],
+    "generator_weight": 0.9781772616006116,
+    "instance": "prod/global",
+    "nevents": 5943987,
+    "nfiles": 23,
+    "nick": "TTHtoNon2B_M125_2023postBPix",
+    "sample_type": "rem_higgs",
+    "stxs": {
+        "bins": {
+            "600": [
+                0.9544316689188255,
+                0.9293523843782683,
+                1.01138869207895
+            ],
+            "601": [
+                1.002529274354523,
+                0.9119165378566961,
+                1.0568295635444322
+            ],
+            "602": [
+                0.9781879648002115,
+                0.9105569331624214,
+                1.0584319962001763
+            ],
+            "603": [
+                1.0190433670845818,
+                0.9078104232440177,
+                1.061557200297992
+            ],
+            "604": [
+                1.0187624056328282,
+                0.9026276793765143,
+                1.067828247817378
+            ],
+            "605": [
+                1.0214664789596812,
+                0.8958963712017252,
+                1.073696611173886
+            ]
+        },
+        "family": 6
+    },
+    "xsec": 0.23834513777777777,
+    "xsec_ref": {
+        "calculation": "0.5689 * (1-0.581067) = 0.23835",
+        "order": "NLO(QCD)+NLO(EW)",
+        "reference": "LHCHWG (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/LHCHWG136TeVxsec_extrap), BR (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/CERNYellowReportPageBR)"
+    }
+}

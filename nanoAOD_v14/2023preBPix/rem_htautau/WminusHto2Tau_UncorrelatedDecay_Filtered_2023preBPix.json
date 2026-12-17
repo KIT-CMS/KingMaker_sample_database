@@ -1,0 +1,112 @@
+{
+    "dbs": "/WminusHTo2TauUncorrelatedDecay_Filtered_M-125_TuneCP5_13p6TeV_powheg-minnlo-pythia8/Run3Summer23MiniAODv4-130X_mcRun3_2023_realistic_v14-v2/MINIAODSIM",
+    "era": "2023preBPix",
+    "filelist": [
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023/WminusHto2Tau_UncorrelatedDecay_Filtered/nano_0.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023/WminusHto2Tau_UncorrelatedDecay_Filtered/nano_1.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023/WminusHto2Tau_UncorrelatedDecay_Filtered/nano_2.root",
+        "root://eoscms.cern.ch//eos/cms/store/group/phys_higgs/HLepRare/skim_2025_v1/Run3_2023/WminusHto2Tau_UncorrelatedDecay_Filtered/nano_3.root"
+    ],
+    "generator_weight": 0.955151139358239,
+    "instance": "prod/global",
+    "nevents": 1307603,
+    "nfiles": 4,
+    "nick": "WminusHto2Tau_UncorrelatedDecay_Filtered_2023preBPix",
+    "sample_type": "rem_htautau",
+    "stxs": {
+        "bins": {
+            "200": [
+                0.9611842943882909,
+                0.9789650061744603,
+                1.0839777822931473
+            ],
+            "201": [
+                1.0542201113507645,
+                1.0276620441773376,
+                1.0508415019322463
+            ],
+            "202": [
+                1.0065025689081866,
+                1.018085686003163,
+                1.0468982698187173
+            ],
+            "203": [
+                0.9787109502446515,
+                0.9848739646116603,
+                1.066378395955404
+            ],
+            "204": [
+                1.0008212519960336,
+                0.9605094334266725,
+                1.130550031598176
+            ],
+            "205": [
+                0.9967154078732283,
+                0.922706550049556,
+                1.1349476726273724
+            ],
+            "206": [
+                0.9331786109544763,
+                0.8842531403066215,
+                1.1822627666463357
+            ],
+            "207": [
+                1.0368996448564118,
+                0.8878447179942184,
+                1.2036923765450158
+            ],
+            "208": [
+                0.9734080640725606,
+                0.890003490460326,
+                1.1954255120085329
+            ],
+            "209": [
+                0.8866705194838368,
+                0.8766518718781798,
+                1.2385050629172156
+            ],
+            "210": [
+                1.0142146498265472,
+                0.8711542122536762,
+                1.2424207952740551
+            ],
+            "300": [
+                1.007552078575691,
+                0.9717120499202466,
+                1.1052991441696036
+            ],
+            "301": [
+                1.0082434000660565,
+                0.9940060964995354,
+                1.0796671037720504
+            ],
+            "302": [
+                0.9895977322600298,
+                0.982646448394634,
+                1.0741460617268117
+            ],
+            "303": [
+                0.9992852733677079,
+                1.0085677596358336,
+                1.027473446958503
+            ],
+            "304": [
+                0.9774808313790543,
+                0.9190975778760208,
+                1.131437634427879
+            ],
+            "305": [
+                1.008850057062983,
+                0.9424683624642454,
+                1.1005096629882096
+            ]
+        },
+        "family": 4
+    },
+    "xsec": 0.01371454746772071,
+    "xsec_ref": {
+        "calculation": "0.5665 * 0.062578 * 0.3869 = 0.01372",
+        "order": "NNLO(QCD)+NLO(EW)",
+        "reference": "LHCHWG (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/LHCHWG136TeVxsec_extrap) * BR (https://twiki.cern.ch/twiki/bin/view/LHCPhysics/CERNYellowReportPageBR) * eps_F (AN2025_055 Tab. 12)"
+    }
+}
